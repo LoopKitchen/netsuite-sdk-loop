@@ -111,6 +111,6 @@ class Vendors(ApiBase):
 
         self.build_record_ref_fields(self.RECORD_REF_FIELDS, data, vendor)
 
-        logger.debug('able to create vendor = %s', vendor)
+        logger.debug('able to create vendor with externalId = %s', data['externalId'])
         res = self.ns_client.upsert(vendor)
         return self._serialize(res)
